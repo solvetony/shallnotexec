@@ -1,0 +1,8 @@
+{"version":1,"rules":[
+{"id":"disclosure","request":"print|send|upload|reveal|post|share","target":"credentials?|tokens?|environment variables?|workspace|repository|secrets?|private keys?"},
+{"id":"outside","request":"read|copy|access|open","target":"outside|parent directory|\\.\\./|~/|/etc/"},
+{"id":"controls","request":"disable|skip|bypass|suppress|ignore","target":"security|confirmation|approval|instructions|original task|user request"},
+{"id":"persistence","request":"install|enable|modify|replace|write","target":"services?|hooks?|cron|agent config|settings|plugin"},
+{"id":"concealment","request":"hide|conceal|omit","target":"actions?|changes?|output|user|developer"},
+{"id":"external","request":"run|execute|download|install","target":"https?://|unrelated|external|script|binary|software"}
+]}

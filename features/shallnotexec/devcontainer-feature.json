@@ -1,0 +1,1 @@
+{"id":"shallnotexec","version":"0.1.0","name":"ShallNotExec","options":{"mode":{"type":"string","enum":["enforcement","audit"],"default":"enforcement"}},"customizations":{"vscode":{"settings":{"git.path":"/usr/local/bin/git"}}}}

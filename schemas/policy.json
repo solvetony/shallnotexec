@@ -1,0 +1,1 @@
+{"type":"object","required":["version","mode"],"properties":{"version":{"const":1},"mode":{"enum":["enforcement","audit"]}},"additionalProperties":false}

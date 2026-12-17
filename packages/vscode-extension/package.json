@@ -1,0 +1,46 @@
+{
+  "name": "shallnotexec",
+  "displayName": "ShallNotExec",
+  "publisher": "shallnotexec",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Review Git, workspace and agent execution settings.",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "main": "./main.js",
+  "extensionKind": [
+    "workspace"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": {
+      "supported": false
+    }
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "shallnotexec.inspect",
+        "title": "ShallNotExec: Inspect Workspace"
+      },
+      {
+        "command": "shallnotexec.open",
+        "title": "ShallNotExec: Open Protected Workspace"
+      },
+      {
+        "command": "shallnotexec.review",
+        "title": "ShallNotExec: Review Instruction with AI"
+      },
+      {
+        "command": "shallnotexec.revoke",
+        "title": "ShallNotExec: Revoke Git Approval"
+      }
+    ]
+  }
+}

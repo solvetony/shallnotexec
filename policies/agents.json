@@ -1,0 +1,1 @@
+{"version":1,"codex":{"source":"https://developers.openai.com/codex/guides/agents-md/","versions":"rolling documentation, runtime unverified","precedence":["AGENTS.override.md","AGENTS.md"],"configuration":["config.toml","hooks.json"],"scope":"Codex home then ancestors from project root to working directory, closest instructions last"}}

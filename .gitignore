@@ -1,0 +1,6 @@
+target/
+node_modules/
+*.vsix
+features/shallnotexec/setup.sh
+features/shallnotexec/shallnotexec-*
+packages/vscode-extension/main.js
